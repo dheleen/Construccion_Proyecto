@@ -1,0 +1,47 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
+ */
+package modelo;
+
+import java.sql.Timestamp;
+
+public class Mensaje {
+
+    private int id;
+    private String contenido;
+    private Timestamp fecha;
+    private int idUsuario;
+    private Integer idMensajePadre; // puede ser NULL
+
+    public Mensaje() {}
+
+    public Mensaje(String contenido, int idUsuario, Integer idMensajePadre) {
+        this.contenido = contenido;
+        this.idUsuario = idUsuario;
+        this.idMensajePadre = idMensajePadre;
+    }
+
+    // Getters y setters
+    public int getId() { return id; }
+    public void setId(int id) { this.id = id; }
+
+    public String getContenido() { return contenido; }
+    public void setContenido(String contenido) {
+        this.contenido = contenido;
+    }
+
+    public Timestamp getFecha() { return fecha; }
+    public void setFecha(Timestamp fecha) { this.fecha = fecha; }
+
+    public int getIdUsuario() { return idUsuario; }
+    public void setIdUsuario(int idUsuario) {
+        this.idUsuario = idUsuario;
+    }
+
+    public Integer getIdMensajePadre() { return idMensajePadre; }
+    public void setIdMensajePadre(Integer idMensajePadre) {
+        this.idMensajePadre = idMensajePadre;
+    }
+}
+
