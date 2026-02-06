@@ -1,9 +1,3 @@
-<%-- 
-    Document   : index
-    Created on : 5 feb. 2026, 06:31:23
-    Author     : dhaca
---%>
-
 <%@page contentType="text/html" pageEncoding="UTF-8"%>
 <%@page session="true"%>
 <!DOCTYPE html>
@@ -11,6 +5,8 @@
 <head>
     <meta charset="UTF-8">
     <title>Foro - Inicio</title>
+    <link rel="stylesheet" href="css/estilos.css">
+
 </head>
 <body>
 

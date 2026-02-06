@@ -1,15 +1,11 @@
-<%-- 
-    Document   : registro
-    Created on : 5 feb. 2026, 06:31:51
-    Author     : dhaca
---%>
-
 <%@page contentType="text/html" pageEncoding="UTF-8"%>
 <!DOCTYPE html>
 <html>
 <head>
     <meta charset="UTF-8">
     <title>Registro</title>
+    <link rel="stylesheet" href="css/estilos.css">
+
 </head>
 <body>
 

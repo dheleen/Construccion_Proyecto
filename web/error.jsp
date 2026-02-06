@@ -1,15 +1,11 @@
-<%-- 
-    Document   : error
-    Created on : 5 feb. 2026, 06:32:17
-    Author     : dhaca
---%>
-
 <%@page contentType="text/html" pageEncoding="UTF-8"%>
 <!DOCTYPE html>
 <html>
 <head>
     <meta charset="UTF-8">
     <title>Error</title>
+    <link rel="stylesheet" href="css/estilos.css">
+
 </head>
 <body>
 

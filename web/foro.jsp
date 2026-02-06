@@ -1,9 +1,3 @@
-<%-- 
-    Document   : foro
-    Created on : 5 feb. 2026, 06:31:58
-    Author     : dhaca
---%>
-
 <%@page contentType="text/html" pageEncoding="UTF-8"%>
 <%@page import="java.util.List"%>
 <%@page import="modelo.Mensaje"%>
@@ -14,6 +8,7 @@
 <head>
     <meta charset="UTF-8">
     <title>Foro</title>
+    <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
 
